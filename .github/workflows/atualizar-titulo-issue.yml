@@ -33,7 +33,9 @@ jobs:
 
             // Opção do formulário -> nome no título e grupo do FreeIPA. A ordem importa:
             // 'Spark Notebook' antes de 'Spark', que também casa a opção antiga "Spark (hpc-spark-45)"
+            // DGX-1 só tem usuário local (criado na máquina, grupo docker), sem grupo no FreeIPA
             const clusters = [
+              { chave: 'DGX-1', nome: 'DGX-1', grupo: '(usuário local na DGX-1, grupo docker)' },
               { chave: 'H100', nome: 'DGX H100', grupo: 'group_u_dgx-h100-<numero>' },
               { chave: 'B200', nome: 'DGX B200', grupo: 'group_u_dgx-b200-<numero>' },
               { chave: 'Spark Notebook', nome: 'Spark Notebook', grupo: 'group_u_jupyter-sparks' },

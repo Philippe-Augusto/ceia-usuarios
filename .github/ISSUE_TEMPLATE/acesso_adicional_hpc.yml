@@ -12,6 +12,8 @@ body:
 
         Caso ainda não possua nenhum cadastro no ambiente, utilize o formulário **"Solicitação de Acesso a Cluster HPC"** em vez deste.
 
+        **Antes de preencher:** peça ao professor responsável que envie um email para **infra@ceia.ufg.br** autorizando o acesso ao novo cluster.
+
   - type: markdown
     attributes:
       value: "<br>"
@@ -36,6 +38,7 @@ body:
       options:
         - "DGX H100"
         - "DGX B200"
+        - "DGX-1"
         - "Spark Slurm (Compartilhado)"
         - "Spark Notebook (GAIA/FCE)"
         - 'Outro (especificar no campo "Observações")'

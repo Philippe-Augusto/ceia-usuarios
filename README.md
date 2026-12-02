@@ -4,11 +4,13 @@ Solicitação de acesso aos clusters HPC do CEIA/Akcit.
 
 ## Como pedir acesso
 
-1. Abra uma [nova issue](../../issues/new/choose) e escolha o formulário:
+1. Peça ao coordenador do projeto que envie um email para **infra@ceia.ufg.br** autorizando o seu acesso.
+   Sem esse email a solicitação não é atendida.
+2. Abra uma [nova issue](../../issues/new/choose) e escolha o formulário:
    - **Solicitação de Acesso a Cluster HPC**: primeiro acesso. Anexe o Termo de Responsabilidade assinado (PDF).
    - **Solicitação de Acesso Adicional**: você já tem usuário e precisa de outro cluster.
-2. Se faltar algum dado, um comentário automático indica o que corrigir. Edite a issue (`...` → **Edit**).
-3. Depois da aprovação, você recebe por email o usuário, a senha temporária, o arquivo da VPN e o link do manual.
+3. Se faltar algum dado, um comentário automático indica o que corrigir. Edite a issue (`...` → **Edit**).
+4. Depois da aprovação, você recebe por email o usuário, a senha temporária, o arquivo da VPN e o link do manual.
    No primeiro login a senha temporária precisa ser trocada.
 
 Não coloque senhas nem dados sensíveis além do que o formulário pede: **as issues são públicas**.
@@ -23,7 +25,8 @@ Não coloque senhas nem dados sensíveis além do que o formulário pede: **as i
 Labels: `novo-acesso` / `acesso-cluster-adicional` (tipo), `pendente`, `dados-pendentes`.
 
 Grupo por plataforma: DGX H100 → `group_u_dgx-h100-<numero>`, DGX B200 → `group_u_dgx-b200-<numero>`,
-Spark Slurm → `group_u_hpc-spark-45`, Spark Notebook → `group_u_jupyter-sparks`. Se a issue for editada, os dados do comentário
+Spark Slurm → `group_u_hpc-spark-45`, Spark Notebook → `group_u_jupyter-sparks`. DGX-1 → usuário local
+na máquina, no grupo `docker` (sem grupo no FreeIPA). Se a issue for editada, os dados do comentário
 são atualizados.
 
 Ao marcar "Email enviado" no checklist, o workflow registra a data e quem marcou.
